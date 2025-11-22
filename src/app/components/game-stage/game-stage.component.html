@@ -1,0 +1,33 @@
+<div class="card stage-card" *ngIf="stage$ | async as stage">
+  <div class="stage-header">
+    <h3>{{ stage.title }}</h3>
+    <span class="team-badge" *ngIf="team$ | async as team">{{ team.name }}</span>
+  </div>
+
+  <p class="description">{{ stage.description }}</p>
+
+  <div class="cipher-box {{ stage.cipherType.toLowerCase().replace(' ', '-') }}">
+    <p class="cipher-text">{{ stage.cipherText }}</p>
+  </div>
+
+  <div class="action-area">
+    <p class="instruction">
+      Cuando hayan completado la tarea, reúnan a su equipo.
+      <strong>Mantén presionado el botón y GRITEN su nombre de equipo durante 3 segundos</strong>
+      para avanzar.
+    </p>
+
+    <button
+      class="scout-btn yell-btn"
+      [class.yelling]="isYelling$ | async"
+      (mousedown)="startYelling()"
+      (mouseup)="stopYelling()"
+      (mouseleave)="stopYelling()"
+      (touchstart)="startYelling()"
+      (touchend)="stopYelling()"
+    >
+      <span *ngIf="!(isYelling$ | async)">📣 ¡GRITAR NOMBRE DEL EQUIPO! 📣</span>
+      <span *ngIf="isYelling$ | async">¡GRITANDO! (Mantén presionado...)</span>
+    </button>
+  </div>
+</div>

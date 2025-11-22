@@ -1,0 +1,16 @@
+<div class="container main-layout" >
+  <header class="scout-header">
+    <h1>⚜️ Búsqueda del Tesoro Sócrates ⚜️</h1>
+  </header>
+
+  <main [ngSwitch]="gameState$ | async">
+    <app-team-selector *ngSwitchCase="GameState.TEAM_SELECTION"></app-team-selector>
+    <app-game-stage *ngSwitchCase="GameState.PLAYING"></app-game-stage>
+    <app-final-stage *ngSwitchCase="GameState.FINAL_STAGE"></app-final-stage>
+    <app-success-screen *ngSwitchCase="GameState.FINISHED"></app-success-screen>
+  </main>
+</div>
+
+<ng-template #loading>
+  <div class="loading">Cargando la aventura...</div>
+</ng-template>

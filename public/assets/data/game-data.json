@@ -1,0 +1,44 @@
+{
+  "teams": [
+    { "id": "platon", "name": "Platón" },
+    { "id": "criton", "name": "Critón" },
+    { "id": "atenas", "name": "Atenas" },
+    { "id": "thymos", "name": "Thymos" }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "title": "Etapa 1: El Primer Contacto",
+      "description": "Descifra el siguiente mensaje para encontrar el primer paso. ¡Necesitarás registrarte allí!",
+      "cipherText": "... -.. --. ... .-.-.- ... -.-. --- ..- - .-.-.- --- .-. --.",
+      "cipherType": "Morse",
+      "solutionNote": "El sitio web es sdgs.scout.org"
+    },
+    {
+      "id": 2,
+      "title": "Etapa 2: El Proyecto",
+      "description": "Descifra el siguiente mensaje para entender tu misión principal.",
+      "cipherText": "B2s34 15 7r9y1389 m4s 6n81r1s4n81 y q21 s1 p21d4 475634r 1n 393h4b4mb4 (d136d159 39n 82 1q2679) (+10 72n89s 1x8r4s), 45 f6n45 h4br4 2n d1b481 79r s4b1r c245 1s 15 m1j9r, 81ndr4n 1 m6n289 74r4 1x79n1r y 1 m6n289 d1 59s 98r9s 1q2679s 74r4 r1f284r 15 7r9y1389.",
+      "cipherType": "Eucalipto",
+      "solutionNote": "Preparen su debate."
+    },
+    {
+      "id": 3,
+      "title": "Etapa 3: Una pic en Equipo",
+      "description": "Descifra el siguiente mensaje para descrubir el tipo de foto",
+      "cipherText": "",
+      "cipherType": "Tic Tac Toe",
+      "solutionNote": "¡Foto de pirámide!"
+    }
+  ],
+  "finalStage": {
+    "title": "La Última Pista",
+    "description": "El tesoro está cerca. Descifra esta clave combinada e introduce la palabra clave final en el cuadro de texto.",
+    "combinedCipher": {
+      "part1_morse": ". ... - .- (Espacio) - . ... --- .-. ---",
+      "part2_eucalipto": "5st7 5n t1",
+      "part3_tictactoe": ""
+    },
+    "correctAnswers": ["corazón", "Corazón", "corazon", "Corazon"]
+  }
+}

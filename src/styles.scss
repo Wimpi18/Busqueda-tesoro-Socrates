@@ -1,1 +1,86 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 20px;
+  background-image: url('https://www.transparenttextures.com/patterns/cartographer.png'); /* Textura de mapa opcional */
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.scout-header {
+  text-align: center;
+  color: #5e2129; /* Color tipo cuero/madera */
+  margin-bottom: 30px;
+  h1 { font-size: 2.5em; text-shadow: 1px 1px 2px rgba(0,0,0,0.1);}
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.scout-btn {
+  background-color: #004f9e; /* Azul Scout */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1.1em;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  font-weight: bold;
+  width: 100%;
+
+  &:hover { background-color: #003d7a; }
+  &:active { transform: scale(0.98); }
+}
+
+/* Estilos específicos de las etapas */
+.cipher-box {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border-left: 5px solid #004f9e;
+  font-family: 'Courier New', Courier, monospace; /* Fuente monoespaciada para claves */
+
+  &.tic-tac-toe {
+     border-left-color: #d9534f;
+     font-style: italic;
+     color: #555;
+  }
+  .cipher-text {
+    font-size: 1.2em;
+    word-break: break-word;
+  }
+}
+
+.yell-btn {
+  background-color: #d9534f; /* Rojo para acción intensa */
+  &:hover { background-color: #c9302c; }
+  &.yelling {
+    background-color: #e77c78;
+    animation: shake 0.5s infinite;
+  }
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
