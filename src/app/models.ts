@@ -10,6 +10,7 @@ export interface Stage {
   cipherText: string;
   cipherType: string;
   solutionNote?: string;
+  imageHint?: string;
 }
 
 export interface FinalStageData {
@@ -20,6 +21,7 @@ export interface FinalStageData {
     part2_eucalipto: string;
     part3_tictactoe: string;
   };
+  imageHint?: string;
   correctAnswers: string[];
 }
 

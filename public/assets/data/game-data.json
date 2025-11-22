@@ -25,9 +25,10 @@
     {
       "id": 3,
       "title": "Etapa 3: Una pic en Equipo",
-      "description": "Descifra el siguiente mensaje para descrubir el tipo de foto",
+      "description": "Descifra el siguiente mensaje para descubrir el tipo de foto",
       "cipherText": "",
       "cipherType": "Tic Tac Toe",
+      "imageHint": "assets/images/foto.png",
       "solutionNote": "¡Foto de pirámide!"
     }
   ],
@@ -39,6 +40,7 @@
       "part2_eucalipto": "5st7 5n t1",
       "part3_tictactoe": ""
     },
+    "imageHint": "assets/images/corazon.png",
     "correctAnswers": ["corazón", "Corazón", "corazon", "Corazon"]
   }
 }

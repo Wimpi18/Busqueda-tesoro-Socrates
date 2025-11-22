@@ -84,3 +84,66 @@ body {
   90% { transform: translate(1px, 2px) rotate(0deg); }
   100% { transform: translate(1px, -2px) rotate(-1deg); }
 }
+
+/* --- ADAPTACIÓN DE IMAGEN (CLAVE) --- */
+.stage-image-clue {
+    // Esto asegura que la imagen nunca exceda el ancho del contenedor.
+    max-width: 100%;
+    // Esto mantiene la proporción original de la imagen.
+    height: auto;
+    // Opcional: Centrar la imagen y darle un poco de espacio
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px; /* Borde suave */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- ESTILOS GENERALES DEL CONTENEDOR DE CLAVE --- */
+.cipher-box {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 6px;
+    // Estilo predeterminado para diferenciarlo del resto del texto
+    background-color: #f7f7f7; 
+    border-left: 5px solid var(--scout-blue, #007bff); /* Línea de color a la izquierda */
+}
+
+.cipher-text {
+    font-family: 'Courier New', Courier, monospace; /* Fuente monoespacio para claves */
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    white-space: pre-wrap; /* Mantiene saltos de línea y espacios si los hubiera */
+}
+
+/* --- ESTILOS DINÁMICOS POR TIPO DE CIFRADO --- */
+
+// Estilo para el Cifrado Morse
+.morse {
+    background-color: #fff9e6; /* Amarillo muy pálido */
+    border-color: #ffc107; /* Amarillo oscuro */
+}
+
+// Estilo para el Cifrado Eucalipto (ejemplo)
+.eucalipto {
+    background-color: #e6ffeb; /* Verde pálido */
+    border-color: #28a745; /* Verde bandera */
+}
+
+// Estilo para el Cifrado Tic-Tac-Toe / Pigpen (ejemplo)
+.tic-tac-toe {
+    background-color: #e6f7ff; /* Azul celeste pálido */
+    border-color: #007bff; /* Azul primario */
+}
+
+/* --- ESTILOS DEL BOTÓN DE GRITO (Yelling) --- */
+.yell-btn {
+    transition: all 0.2s ease;
+}
+
+.yell-btn.yelling {
+    background-color: #dc3545; /* Rojo de advertencia/acción */
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.6);
+}

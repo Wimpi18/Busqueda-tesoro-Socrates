@@ -15,11 +15,13 @@ export class GameStageComponent implements OnInit {
   stage$: Observable<Stage | null>;
   team$: Observable<Team | null>;
   isYelling$: Observable<boolean>;
+  currentStage$: Observable<Stage | null>;
 
   constructor(private gameService: GameService) {
     this.stage$ = this.gameService.currentStage$;
     this.team$ = this.gameService.currentTeam$;
     this.isYelling$ = this.gameService.isYelling$;
+    this.currentStage$ = this.gameService.currentStage$;
   }
 
   ngOnInit(): void {}

@@ -1,13 +1,21 @@
-<div class="card stage-card" *ngIf="stage$ | async as stage">
+<div class="card stage-card" *ngIf="currentStage$ | async as currentStage">
+  
   <div class="stage-header">
-    <h3>{{ stage.title }}</h3>
+    <h3>{{ currentStage.title }}</h3>
     <span class="team-badge" *ngIf="team$ | async as team">{{ team.name }}</span>
   </div>
 
-  <p class="description">{{ stage.description }}</p>
+  <p class="description">{{ currentStage.description }}</p>
 
-  <div class="cipher-box {{ stage.cipherType.toLowerCase().replace(' ', '-') }}">
-    <p class="cipher-text">{{ stage.cipherText }}</p>
+  <img
+    *ngIf="currentStage.imageHint"
+    [src]="currentStage.imageHint"
+    alt="Pista visual de la etapa"
+    class="stage-image-clue"
+  />
+
+  <div class="cipher-box {{ currentStage.cipherType!.toLowerCase().replace(' ', '-') }}">
+    <p class="cipher-text">{{ currentStage.cipherText }}</p>
   </div>
 
   <div class="action-area">
